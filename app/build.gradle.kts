@@ -11,7 +11,7 @@ android {
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "com.opentune"
+        applicationId = "com.nocturne.music"
         minSdk = 26
         targetSdk = 36
         versionCode = 47
